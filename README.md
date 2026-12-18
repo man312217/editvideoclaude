@@ -11,6 +11,9 @@ Semua skill Claude berkaitan penghasilan & suntingan video dikumpul di sini.
 | `skills/nano-banana-pro` | Jana & edit imej (Nano Banana Pro / Gemini 3 Pro Image, 1K/2K/4K) untuk thumbnail, visual & aset video |
 | `skills/youtube-agent` | Skrip, hook, tajuk/thumbnail, edit list, retention, Shorts, chapter, audit saluran |
 
+Model sumber terbuka (git submodule) di `vendor/`:
+- `vendor/Wan2.2` — [Wan-Video/Wan2.2](https://github.com/Wan-Video/Wan2.2): model jana video (T2V, I2V, TI2V, S2V, Animate). Klon dengan `git clone --recurse-submodules`, atau `git submodule update --init` selepas klon biasa. Berat model (weights) perlu dimuat turun berasingan dari Hugging Face/ModelScope.
+
 Perintah (slash command) dari plugin ai-video-editor ada di `commands/`:
 - `commands/ai-video-shot.md` — jana satu klip video
 - `commands/ai-video-edit.md` — tunjuk timeline & ambil arahan suntingan
